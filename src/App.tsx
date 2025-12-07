@@ -8,7 +8,7 @@ function App() {
         <div className="flex flex-col min-h-[100vh]">
           <Routes>
             {/* <Route path="/" element={<HomePage />} />
-            <Route path="/train" element={<TrainViewPage />} />
+            <Route path="/train" element={<AuthPage />} />
             <Route path="/place" element={<PlaceViewPage />} />
             <Route path="/passangers" element={<PassangersPage />} />
             <Route path="/confirmation" element={<ConfirmationPage />} />
